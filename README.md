@@ -1,12 +1,12 @@
 # Evaluation lab - Akka
 
-## Group number: XX
+## Group number: 56
 
 ## Group members
 
-- Student 1 
-- Student 2
-- Student 3
+- Tomás Valle Duran
+- Amirali Askari
+- José Martínez Estévez
 
 ## Description of message flows
 
